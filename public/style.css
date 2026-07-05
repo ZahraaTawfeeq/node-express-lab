@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    margin-top: 10px;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(234, 223, 234);
+    color: navy;
+    font-family: "Roboto Slab", serif;
+    text-align: center;
+
+}
+
+header {
+    background-color: rgb(67, 75, 98);
+    padding: 10px;
+    color: white;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+
+section {
+    padding: 10px;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: black;
+    font-style: italic;
+}
